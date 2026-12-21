@@ -1,0 +1,18 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Arduino / ESP32 build outputs
+build/
+*.hex
+*.elf
+*.bin
+*.map
+
+# Temporary logs & local telemetry captures
+*.log
+cbr150r_pitwall_log*.csv
